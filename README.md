@@ -65,7 +65,7 @@ cd ontario-grid-mcp
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
-pytest -q                       # 19 tests, offline, using saved IESO files
+python -m pytest -q             # 19 tests, offline, using saved IESO files
 python scripts/smoke_test.py    # live: starts the server over stdio and calls every tool
 ```
 
